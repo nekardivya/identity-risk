@@ -1,0 +1,63 @@
+.dashboard {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.dashboard h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  border: 3px solid #000;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  min-width: 140px;
+  background: #fff;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s;
+}
+
+.stat-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.stat-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 0.25rem;
+  color: #555;
+}
+
+.stat-critical .stat-value { color: #dc3545; }
+.stat-high .stat-value { color: #fd7e14; }
+.stat-medium .stat-value { color: #0dcaf0; }
+.stat-low .stat-value { color: #6c757d; }
+
+/* Cartoon-brutalist card overrides */
+.card {
+  border-width: 3px !important;
+}
